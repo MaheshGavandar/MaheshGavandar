@@ -2,7 +2,7 @@
 
 <!-- <h3> नमस्ते (Namaste)🙏🏻, I am Mahesh Gavandar 👋</h3> -->
 ### नमस्ते (Namaste)🙏🏻, I am Mahesh Gavandar 👋
-[![Linkedin Badge](https://img.shields.io/badge/-maheshgavandar-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/maheshgavandar/)](https://www.linkedin.com/in/maheshgavandar/)
+[![Linkedin Badge](https://img.shields.io/badge/-maheshgavandar-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/mahesh-gavandar-86602329/)](https://www.linkedin.com/in/mahesh-gavandar-86602329/)
 [![Gmail Badge](https://img.shields.io/badge/-mahesh.gavandar@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:mahesh.gavandar@gmail.com)](mailto:mahesh.gavandar@gmail.com) 
 
 
@@ -43,4 +43,4 @@
 <h3 align="center">Show some &nbsp;❤️&nbsp; by starring some of the repositories!</h3>
 
 <!--[website]: -->
-[linkedin]: https://www.linkedin.com/in/maheshgavandar
+[linkedin]: https://www.linkedin.com/in/mahesh-gavandar-86602329
